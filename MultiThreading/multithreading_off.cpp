@@ -3,7 +3,7 @@
 
 int main()
 {
-  const int size = 1000000;
+  const int size = 100000000;
   const double delta_angle = M_PI / size;
   double result = 0.;
   for (int i = 0; i < size; ++i)

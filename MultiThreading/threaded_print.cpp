@@ -5,7 +5,8 @@ void single_thread(int thread_number)
 {
   for (int i = 0; i < 1000; ++i)
   {
-    std::cout << "Thread " << thread_number << ": " << i << std::endl;
+    std::cout << "Thread " << thread_number
+      << ": " << i << std::endl;
   }
 }
 

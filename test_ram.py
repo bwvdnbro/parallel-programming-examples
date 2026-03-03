@@ -2,6 +2,7 @@
 
 import argparse
 import numpy as np
+import time
 
 if __name__ == "__main__":
   argparser = argparse.ArgumentParser()
@@ -9,4 +10,5 @@ if __name__ == "__main__":
   args = argparser.parse_args()
 
   x = np.zeros(args.size)
+  time.sleep(5.)
   x *= 2
